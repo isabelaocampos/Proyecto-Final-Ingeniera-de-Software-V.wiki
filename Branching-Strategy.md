@@ -11,10 +11,10 @@ El repositorio se estructura en torno a dos ramas infinitas y ramas de soporte t
 * **`main`** (Producción):
     * Contiene el código fuente oficial y estable.
     * **Regla:** Nadie sube código directamente aquí ("Direct pushes prohibited").
-    * Todo cambio llega vía **Pull Request** desde `develop` o `hotfix`.
+    * Todo cambio llega vía **Pull Request** desde `dev` o `hotfix`.
     * Despliega automáticamente al entorno de Producción (Azure AKS).
 
-* **`develop`** (Desarrollo/Integración):
+* **`dev`** (Desarrollo/Integración):
     * Es la rama de integración principal. Contiene las últimas funcionalidades terminadas y probadas.
     * Sirve como base para crear nuevas funcionalidades.
     * Despliega automáticamente al entorno de Pruebas (CI Pipeline).
@@ -22,14 +22,14 @@ El repositorio se estructura en torno a dos ramas infinitas y ramas de soporte t
 ### 2. Ramas de Soporte (Temporales)
 
 * **`feature/*`** (Características):
-    * **Origen:** `develop`
-    * **Destino:** `develop`
+    * **Origen:** `dev`
+    * **Destino:** `dev`
     * **Convención de nombre:** `feature/nombre-funcionalidad` (ej. `feature/auth-service`, `feature/circuit-breaker`).
     * Se utilizan para desarrollar nuevas características o historias de usuario específicas.
 
 * **`fix/*`** (Correcciones):
-    * **Origen:** `develop`
-    * **Destino:** `develop`
+    * **Origen:** `dev`
+    * **Destino:** `dev`
     * **Convención de nombre:** `fix/descripcion-error` (ej. `fix/user-login-error`).
     * Se utilizan para corregir errores detectados durante el desarrollo antes de llegar a producción.
 
@@ -42,8 +42,8 @@ Para mantener la calidad del código y la estabilidad de la arquitectura, seguim
 ### Paso 1: Creación de Rama
 Nunca trabajamos sobre `main` o `develop` localmente.
 ```bash
-git checkout develop
-git pull origin develop
+git checkout dev
+git pull origin dev
 git checkout -b feature/mi-nueva-tarea
 ```
 ### Paso 2: Commits Semánticos
@@ -78,12 +78,12 @@ Una vez terminada la tarea:
 
 ### Paso 4: Fusión (Merge)
 
-Una vez aprobado y con el pipeline en verde ✅, se realiza el "Squash and Merge" a develop. La rama feature/ se elimina automáticamente.
+Una vez aprobado y con el pipeline en verde ✅, se realiza el "Squash and Merge" a dev. La rama feature/ se elimina automáticamente.
 
 🛡️ Políticas de Protección de Ramas
 ------------------------------------
 
-Para asegurar la integridad del código ("Code Guardian"), hemos configurado las siguientes reglas en GitHub:
+Para asegurar la integridad del código , hemos configurado las siguientes reglas en GitHub:
 
 1.  **Require pull request reviews before merging:** Mínimo 1 aprobación requerida.
     
