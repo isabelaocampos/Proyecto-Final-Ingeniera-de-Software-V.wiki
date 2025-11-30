@@ -264,11 +264,6 @@ target/site/jacoco/index.html
 performance_report.html
 ```
 
-**OWASP ZAP Report:**
-```
-zap-report.html
-```
-
 ---
 
 ## 🎯 6. Conclusiones y Mejores Prácticas
