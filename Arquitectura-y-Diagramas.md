@@ -9,7 +9,7 @@ Este documento presenta la visión técnica de la arquitectura de microservicios
 La solución ha sido desplegada en **Microsoft Azure** utilizando una estrategia *Cloud-Native*. Para superar restricciones de cuota y optimizar costos en la suscripción académica, se seleccionó la región **Canada Central**.
 
 ### Diagrama de Despliegue
-<img width="3721" height="2158" alt="Image" src="https://github.com/user-attachments/assets/a3a393aa-a5b3-4267-b58f-20f5cbfb9150" />
+<img width="500" height="2158" alt="Image" src="https://github.com/user-attachments/assets/a3a393aa-a5b3-4267-b58f-20f5cbfb9150" />
 
 ### Componentes Clave:
 * **Región:** Canada Central (Seleccionada por disponibilidad de SKUs).
@@ -30,7 +30,7 @@ La solución ha sido desplegada en **Microsoft Azure** utilizando una estrategia
 El sistema sigue el patrón de arquitectura de microservicios, desacoplando las responsabilidades de negocio en servicios independientes y resilientes.
 
 ### Diagrama de Componentes C
-<img width="2382" height="1784" alt="Image" src="https://github.com/user-attachments/assets/3193f429-a5d7-41b2-8e22-c65178aeb1d6" />
+<img width="500" height="1784" alt="Image" src="https://github.com/user-attachments/assets/3193f429-a5d7-41b2-8e22-c65178aeb1d6" />
 
 ### Patrones Implementados:
 1.  **API Gateway (Spring Cloud Gateway):** Actúa como fachada única para los clientes, enrutando peticiones y ocultando la topología interna de la red.
@@ -49,7 +49,7 @@ El sistema sigue el patrón de arquitectura de microservicios, desacoplando las 
 La automatización es el núcleo de la operación del proyecto, garantizando calidad en cada entrega y eficiencia en costos.
 
 ### Diagrama de Pipelines
-<img width="4578" height="754" alt="Image" src="https://github.com/user-attachments/assets/6cac9e97-60c6-4bf5-b59d-2cfbadde5dc4" />
+<img width="500" height="754" alt="Image" src="https://github.com/user-attachments/assets/6cac9e97-60c6-4bf5-b59d-2cfbadde5dc4" />
 
 ### Flujos Automatizados (GitHub Actions):
 * **Pipeline de Integración (CI - Quality Gate):**
@@ -72,7 +72,7 @@ La automatización es el núcleo de la operación del proyecto, garantizando cal
 Para gestionar el trabajo colaborativo sin conflictos, se implementó estrictamente el modelo GitFlow.
 
 ### Diagrama de Flujo de Trabajo
-<img width="1155" height="846" alt="Image" src="https://github.com/user-attachments/assets/ecf1f479-af8c-4cb9-8131-dee52d177fc4" />
+<img width="500" height="846" alt="Image" src="https://github.com/user-attachments/assets/ecf1f479-af8c-4cb9-8131-dee52d177fc4" />
 
 ### Normas de Gobernanza:
 * **`main`:** Rama protegida. Solo recibe código listo para producción vía Pull Request. Despliegue automático a Producción.
