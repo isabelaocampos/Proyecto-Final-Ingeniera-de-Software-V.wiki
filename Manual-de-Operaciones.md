@@ -143,3 +143,25 @@ Debido a la migración a **Azure MySQL Flexible Server**, el manejo de datos en 
 * **Reset de Datos:** Para reiniciar la base de datos en producción, se debe ejecutar el pod temporal de "Seed Data":
   ```bash
   kubectl apply -f k8s/jobs/seed-data-job.yaml
+  ```
+*   **Migraciones:** Flyway está desactivado en producción (SPRING\_FLYWAY\_ENABLED: false) para evitar bloqueos. Los cambios de esquema se aplican manualmente o mediante scripts SQL validados.
+    
+
+### B. Ciclo de Vida del Clúster (Scale to Zero)
+
+Para optimización de costos (FinOps), el clúster se apaga fuera de horario laboral.
+
+*   **Apagar Todo:**Ejecutar el workflow de GitHub Actions: ops-control -> Scale Down._Acción:_ Detiene nodos AKS y pausa la instancia de MySQL.
+    
+*   **Encender Todo:**Ejecutar el workflow: ops-control -> Scale Up.
+    
+
+### C. Observabilidad y Monitoreo
+
+El acceso a logs y métricas no se realiza vía kubectl logs en producción, sino a través de la plataforma centralizada:
+
+1.  **Logs:** Ir a **Azure Monitor > Containers > Logs**.
+    
+2.  **Métricas:** Ir a **Azure Managed Grafana** (Dashboard unificado).
+    
+3.  **Tracing:** Acceder a la URL interna de Zipkin para ver el grafo de dependencias.
