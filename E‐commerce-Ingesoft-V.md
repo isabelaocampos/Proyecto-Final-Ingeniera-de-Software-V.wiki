@@ -20,8 +20,8 @@ Hemos estructurado la documentación en 4 pilares fundamentales para facilitar l
 
 ### 1. 🧠 Gestión y Metodología (10%)
 Definición de cómo trabajamos, cómo organizamos el código y cómo gestionamos el ciclo de vida.
-* **[[Metodología Ágil (Scrum-ban)]]**: Detalle de nuestros Sprints, roles (Code Guardian vs Integrator) y rituales.
-* **[[Estrategia de Branching (GitFlow)]]**: Normas de uso de ramas `main`, `develop`, `feature` y políticas de protección.
+* **[[Metodología de trabajo]]**: Detalle de nuestros Sprints, roles (Code Guardian vs Integrator) y rituales.
+* **[[Estrategia de Branching ]]**: Normas de uso de ramas `main`, `develop`, `feature` y políticas de protección.
 
 ### 2. 🏗️ Arquitectura y Diseño (10%)
 Decisiones técnicas que sustentan la solución.
