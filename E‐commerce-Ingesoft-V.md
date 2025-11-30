@@ -10,7 +10,7 @@ Bienvenido a la documentación oficial del proyecto. Este repositorio contiene l
 | :--- | :--- | :--- |
 | **🌐 Aplicación en Vivo** | Acceso al Gateway público (Azure) | [http://4.239.160.144:8080](http://4.239.160.144:8080) |
 | **📊 Tablero de Gestión** | Seguimiento de Sprints y Tareas | [Ver GitHub Project](https://github.com/users/isabelaocampos/projects/TU_NUMERO_DE_PROYECTO) |
-| **🔁 Pipeline CI/CD** | Estado de los despliegues | [Ver GitHub Actions](https://github.com/isabelaocampos/Proyecto-Final-Ingeniera-de-Software-V)/actions) |
+| **🔁 Pipeline CI/CD** | Estado de los despliegues | [Ver GitHub Actions](https://github.com/isabelaocampos/Proyecto-Final-Ingeniera-de-Software-V/actions) |
 
 ---
 
