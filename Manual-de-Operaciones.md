@@ -135,3 +135,11 @@ Esta sección detalla los errores más frecuentes encontrados durante la operaci
 *   **Swagger UI (Documentación API):** http://4.239.160.144:8080/swagger-ui.html (Si está habilitado).
     
 *   **Monitor de Salud:** http://4.239.160.144:8080/actuator/health
+
+## 7. Procedimientos Avanzados de Infraestructura (Cloud-Native)
+
+### A. Gestión de Base de Datos (PaaS)
+Debido a la migración a **Azure MySQL Flexible Server**, el manejo de datos en producción difiere del entorno local (H2).
+* **Reset de Datos:** Para reiniciar la base de datos en producción, se debe ejecutar el pod temporal de "Seed Data":
+  ```bash
+  kubectl apply -f k8s/jobs/seed-data-job.yaml
