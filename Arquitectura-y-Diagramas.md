@@ -9,7 +9,8 @@ Este documento presenta la visión técnica de la arquitectura de microservicios
 La solución ha sido desplegada en **Microsoft Azure** utilizando una estrategia *Cloud-Native*. Para superar restricciones de cuota y optimizar costos en la suscripción académica, se seleccionó la región **Canada Central**.
 
 ### Diagrama de Despliegue
-<img width="1000" height="500" alt="Image" src="https://github.com/user-attachments/assets/a3a393aa-a5b3-4267-b58f-20f5cbfb9150" />
+
+<img width="1000" height="500" alt="Image" src="https://github.com/user-attachments/assets/23be560b-0465-4f2e-8102-fcc540d94ded" />
 
 ### Componentes Clave:
 * **Región:** Canada Central (Seleccionada por disponibilidad de SKUs).
