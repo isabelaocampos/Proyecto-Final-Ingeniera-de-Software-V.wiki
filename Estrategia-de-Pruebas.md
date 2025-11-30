@@ -5,13 +5,6 @@ Para garantizar la fiabilidad de la arquitectura de microservicios sin compromet
 
 El objetivo es detectar errores en las fases más tempranas del ciclo de vida (CI) mediante herramientas ligeras y automatizadas.
 
-```mermaid
-pyramid
-    "Manual / Exploratorio"
-    "E2E (Flujos Críticos)"
-    "Integración (API Contract)"
-    "Unitarias (Lógica de Negocio)"
-```
 
 2\. Niveles de Prueba Implementados
 -----------------------------------
