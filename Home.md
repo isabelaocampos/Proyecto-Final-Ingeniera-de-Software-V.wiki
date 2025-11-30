@@ -25,7 +25,7 @@ Definición de cómo trabajamos, cómo organizamos el código y cómo gestionamo
 
 ### 2. 🏗️ Arquitectura y Diseño (10%)
 Decisiones técnicas que sustentan la solución.
-* **[[Catálogo de Patrones de Diseño]]**: Documentación de patrones implementados (Circuit Breaker, Rate Limiter, Discovery, Gateway).
+* **[[Catálogo de Patrones]]**: Documentación de patrones implementados (Circuit Breaker, Rate Limiter, Discovery, Gateway).
 * **[[Arquitectura y Diagramas]]**: Diagramas de despliegue en Azure AKS.
 
 ### 3. 🛡️ Calidad y Pruebas (15%)
