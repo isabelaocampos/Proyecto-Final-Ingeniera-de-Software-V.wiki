@@ -30,7 +30,7 @@ Decisiones técnicas que sustentan la solución.
 
 ### 3. 🛡️ Calidad y Pruebas (15%)
 Estrategia "Shift-Left" para asegurar la calidad sin comprometer recursos.
-* **[[Estrategia de Pruebas (Testing Pyramid)]]**: Detalle de pruebas Unitarias, E2E ligeras, Seguridad (OWASP) y Rendimiento (Locust).
+* **[[Estrategia de Pruebas]]**: Detalle de pruebas Unitarias, E2E ligeras, Seguridad (OWASP) y Rendimiento (Locust).
 * **Reportes de Calidad**:
     * 📉 [Reporte de Cobertura (JaCoCo)](../../actions) (Ver en Artifacts del Pipeline)
     * 🛡️ [Reporte de Seguridad (OWASP ZAP)](../../actions)
