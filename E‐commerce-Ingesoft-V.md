@@ -26,7 +26,7 @@ Definición de cómo trabajamos, cómo organizamos el código y cómo gestionamo
 ### 2. 🏗️ Arquitectura y Diseño (10%)
 Decisiones técnicas que sustentan la solución.
 * **[[Catálogo de Patrones de Diseño]]**: Documentación de patrones implementados (Circuit Breaker, Rate Limiter, Discovery, Gateway).
-* **[[Arquitectura de Infraestructura]]**: (Opcional) Diagramas de despliegue en Azure AKS.
+* **[[Arquitectura y Diagramas]]**: Diagramas de despliegue en Azure AKS.
 
 ### 3. 🛡️ Calidad y Pruebas (15%)
 Estrategia "Shift-Left" para asegurar la calidad sin comprometer recursos.
@@ -38,7 +38,7 @@ Estrategia "Shift-Left" para asegurar la calidad sin comprometer recursos.
 ### 4. 💰 Operaciones y FinOps (20% + Bonos)
 Cómo operamos la plataforma de manera eficiente y económica.
 * **[[Infraestructura como Código (Terraform)]]**: Explicación de los scripts de aprovisionamiento.
-* **[[Costos de Infraestructura (FinOps)]]**: Análisis de costos, ahorros logrados (H2, Alpine) y proyección de producción.
+* **[[Costos de Infraestructura]]**: Análisis de costos, ahorros logrados (H2, Alpine) y proyección de producción.
 
 ---
 
@@ -57,4 +57,4 @@ Cómo operamos la plataforma de manera eficiente y económica.
 | Miembro | Rol Principal | Enfoque |
 | :--- | :--- | :--- |
 | **Valentina Gonzalez** | **Code Guardian (QA & DevOps)** | Calidad, Seguridad, Automatización, Documentación y Estrategia FinOps. |
-| **Isabella Ocampo** | **Integrator (Cloud Lead)** | Integración de Micro
+| **Isabella Ocampo** | **Integrator (Cloud Lead)** | Integración de Microservicios, Terraform, Despliegue en Azure AKS. |
