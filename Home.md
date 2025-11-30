@@ -1,10 +1,10 @@
-# 🚀 Proyecto Final: Arquitectura de Microservicios E-commerce
+# Proyecto Final: Arquitectura de Microservicios E-commerce
 
 Bienvenido a la documentación oficial del proyecto. Este repositorio contiene la implementación de una arquitectura de microservicios resiliente, desplegada en **Azure Kubernetes Service (AKS)**, siguiendo prácticas modernas de **DevOps**, **FinOps** y **Shift-Left Testing**.
 
 ---
 
-## 🎯 Enlaces Rápidos (Quick Links)
+## Enlaces Rápidos (Quick Links)
 
 | Recurso | Descripción | Enlace |
 | :--- | :--- | :--- |
@@ -14,7 +14,7 @@ Bienvenido a la documentación oficial del proyecto. Este repositorio contiene l
 
 ---
 
-## 📚 Índice de Documentación
+## Índice de Documentación
 
 Hemos estructurado la documentación en 4 pilares fundamentales para facilitar la auditoría del proyecto:
 
