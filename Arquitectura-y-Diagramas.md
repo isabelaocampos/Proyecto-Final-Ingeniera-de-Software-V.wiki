@@ -76,7 +76,7 @@ Para gestionar el trabajo colaborativo sin conflictos, se implementó estrictame
 <img width="1000" height="600" alt="Image" src="https://github.com/user-attachments/assets/ecf1f479-af8c-4cb9-8131-dee52d177fc4" />
 
 ### Normas de Gobernanza:
-* **`main`:** Rama protegida. Solo recibe código listo para producción vía Pull Request. Despliegue automático a Producción.
-* **`develop`:** Rama de integración continua. Despliegue automático a entorno de pruebas.
+* **`master`:** Rama protegida. Solo recibe código listo para producción vía Pull Request. Despliegue automático a Producción.
+* **`dev`:** Rama de integración continua. Despliegue automático a entorno de pruebas.
 * **`feature/*`:** Ramas temporales para desarrollo de historias de usuario.
 * **Protección:** Se requiere obligatoriamente 1 aprobación de code review y que todos los checks de CI (Tests/Seguridad) estén en verde para poder fusionar código.
