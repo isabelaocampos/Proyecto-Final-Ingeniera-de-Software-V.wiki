@@ -150,7 +150,33 @@ class WebsiteUser(HttpUser):
 | Costo estimado | ~$5-10/ejecución | <$0.10/ejecución |
 | Riesgo de downtime | Alto | Bajo |
 
-### 2.3 Objetivos del Smoke Test
+### 2.3 Implementación con Locust a traves de URL Azure
+
+**Herramienta:** Locust (Python).**Target:** Entorno de Producción en Azure (https://4.239.160.144:8080).
+
+**Configuración Safe Mode (locustfile.py):**
+
+```python
+
+class WebsiteUser(HttpUser):      
+wait_time = between(1, 3)  # Espera humana para no saturar     
+ @task(3)      
+def view_products(self):          # verify=False para soportar IP directa sin dominio         
+ self.client.get("/product-service/api/products", verify=False)   
+```
+
+**Parámetros de Ejecución:**
+
+*   **Usuarios:** 20 concurrentes.
+    
+*   **Spawn Rate:** 1 usuario/segundo.
+    
+*   **Duración:** 2 minutos.
+    
+
+**Resultados:**El reporte generado (performance\_report.html) valida que el API Gateway enruta correctamente el tráfico hacia los microservicios internos en el clúster AKS.
+
+### 2.4 Objetivos del Smoke Test
 
 ✅ **Validar disponibilidad:** Endpoints responden HTTP 200  
 ✅ **Detectar memory leaks:** Monitorear uso de memoria durante 2 minutos  
@@ -186,8 +212,7 @@ Implementación de escaneo de vulnerabilidades en el sistema de archivos y depen
 1. **Build & Test:** Compilación Maven + JUnit
 2. **Coverage Check:** JaCoCo valida cobertura mínima (20%)
 3. **SAST:** SonarCloud analiza código estático
-4. **DAST:** OWASP ZAP escanea endpoints desplegados
-5. **Performance:** Locust ejecuta smoke test
+4. **SCA:** Trivy escanea dependencias vulnerables.
 
 **Quality Gates:**
 ```yaml
@@ -281,9 +306,6 @@ Durante el análisis de seguridad (SCA), se detectaron vulnerabilidades en las d
 **Decisión Técnica:**
 Se ha procedido a **documentar y aceptar el riesgo** temporalmente, configurando el pipeline en modo "Audit" (no bloqueante). La mitigación definitiva requiere la migración a Spring Boot 3.x, la cual está planificada para el siguiente ciclo de desarrollo fuera del alcance de esta entrega académica.
 
-**Elaborado por:** Equipo de QA y DevOps  
-**Fecha:** 27 de Noviembre de 2025  
-**Versión:** 1.0
 
 ### Pipelines de Calidad (Quality Gates)
 Se ha configurado un workflow de GitHub Actions (`quality-gate.yml`) que actúa como barrera de calidad, impidiendo el paso de código que no compile o falle en las pruebas unitarias.
