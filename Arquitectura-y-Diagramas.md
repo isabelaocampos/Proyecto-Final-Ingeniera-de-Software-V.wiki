@@ -50,7 +50,7 @@ El sistema sigue el patrón de arquitectura de microservicios, desacoplando las 
 La automatización es el núcleo de la operación del proyecto, garantizando calidad en cada entrega y eficiencia en costos.
 
 ### Diagrama de Pipelines
-<img width="2500" height="600" alt="Image" src="https://github.com/user-attachments/assets/6cac9e97-60c6-4bf5-b59d-2cfbadde5dc4" />
+<img width="2500" height="400" alt="Image" src="https://github.com/user-attachments/assets/6cac9e97-60c6-4bf5-b59d-2cfbadde5dc4" />
 
 ### Flujos Automatizados (GitHub Actions):
 * **Pipeline de Integración (CI - Quality Gate):**
