@@ -40,6 +40,9 @@ Cómo operamos la plataforma de manera eficiente y económica.
 * **[[Infraestructura como Código (Terraform)]]**: Explicación de los scripts de aprovisionamiento.
 * **[[Costos de Infraestructura]]**: Análisis de costos, ahorros logrados (H2, Alpine) y proyección de producción.
 
+### 5. 👁️ Observabilidad y Monitoreo (10%)
+* **[[Estrategia de Observabilidad y Monitoreo]]**: Estrategia SRE completa (Logs, Métricas, Trazas) optimizada para bajo consumo de recursos (SaaS Offloading)
+
 ---
 
 ## 🛠️ Stack Tecnológico
