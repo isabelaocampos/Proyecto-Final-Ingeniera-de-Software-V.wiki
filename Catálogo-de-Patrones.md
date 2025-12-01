@@ -7,7 +7,7 @@
 ### External Configuration (Configuración Externalizada) [MEJORADO]
 * **Tipo:** Configuración.
 * **Herramienta:** Spring Cloud Config Server (Modo Native).
-* [cite_start]**Propósito:** Desacoplar las propiedades de configuración del código fuente de los microservicios[cite: 23].
+* **Propósito:** Desacoplar las propiedades de configuración del código fuente de los microservicios.
 * **Mejora Implementada:** Se migró de una dependencia Git remota a un **Backend Nativo Local**.
 * **Beneficio:** Aumenta la estabilidad del entorno de desarrollo al eliminar la dependencia de red externa para el arranque de la infraestructura, permitiendo despliegues offline y más rápidos.
 
@@ -26,7 +26,7 @@
 ---
 
 ## 2. Patrones de Resiliencia y Tolerancia a Fallos
-[cite_start]*Implementación de patrones adicionales requeridos utilizando Resilience4j[cite: 22].*
+*Implementación de patrones adicionales requeridos utilizando Resilience4j.*
 
 ### Circuit Breaker (Cortocircuito)
 * **Estado:** Implementado.
@@ -52,5 +52,5 @@
 
 ### Distributed Tracing (Trazabilidad Distribuida)
 * **Herramienta:** Zipkin + Spring Cloud Sleuth.
-* [cite_start]**Propósito:** Asignar un ID único (Trace ID) a cada petición para rastrearla a través de todos los microservicios[cite: 51].
+* **Propósito:** Asignar un ID único (Trace ID) a cada petición para rastrearla a través de todos los microservicios.
 * **Beneficio:** Permite diagnosticar cuellos de botella y errores en flujos complejos de microservicios.
