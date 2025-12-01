@@ -8,7 +8,7 @@ El repositorio se estructura en torno a dos ramas infinitas y ramas de soporte t
 
 ### 1. Ramas Principales
 
-* **`main`** (Producción):
+* **`master`** (Producción):
     * Contiene el código fuente oficial y estable.
     * **Regla:** Nadie sube código directamente aquí ("Direct pushes prohibited").
     * Todo cambio llega vía **Pull Request** desde `dev` o `hotfix`.
