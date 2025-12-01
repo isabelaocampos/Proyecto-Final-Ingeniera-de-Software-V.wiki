@@ -10,7 +10,7 @@ Bienvenido a la documentación oficial del proyecto. Este repositorio contiene l
 | :--- | :--- | :--- |
 | **🌐 Aplicación en Vivo** | Acceso al Gateway público (Azure) | [http://4.239.160.144:8080](http://4.239.160.144:8080) |
 | **🔁 Pipeline CI/CD** | Estado de los despliegues | [Ver GitHub Actions](https://github.com/isabelaocampos/Proyecto-Final-Ingeniera-de-Software-V/actions) |
-| **📺 Video Demo** | Demostración funcional (Youtube/Drive) | [Ver Video](ENLACE_A_TU_VIDEO) |
+| **📺 Video Demo** | Demostración funcional (Youtube/Drive) | [Ver Video](https://youtu.be/CAoI80OJGb0) |
 | **📽️ Presentación** | Diapositivas de sustentación | [Ver Slides](https://www.canva.com/design/DAG6L0POVKk/n3H1tsiIj-uBEzC_OsAvLw/edit?utm_content=DAG6L0POVKk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) |
 
 ---
