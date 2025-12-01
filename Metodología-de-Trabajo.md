@@ -13,7 +13,7 @@ Para el desarrollo del proyecto *Ecommerce Microservices*, el equipo ha adoptado
 ## 2. Herramientas de Gestión
 Para garantizar la trazabilidad y organización, utilizamos las siguientes herramientas:
 
-* [cite_start]**Gestión de Proyecto:** [GitHub Projects (Tablero Kanban)](https://github.com/features/issues)[cite: 10].
+* **Gestión de Proyecto:** [GitHub Projects (Tablero Kanban)](https://github.com/features/issues).
 * **Control de Versiones:** Git + GitHub (GitFlow).
 * **Comunicación Síncrona/Asíncrona:** Discord y WhatsApp para Daily Stand-ups y resolución de bloqueos.
 
@@ -48,7 +48,7 @@ Cumpliendo con los requisitos del proyecto, el desarrollo se ha dividido en iter
     * Infraestructura como Código (Terraform) en Azure.
     * Pipelines de CI/CD (GitHub Actions).
     * Pruebas Automatizadas (Unitarias, E2E, Seguridad y Carga).
-* **Estado:** 🔄 En Progreso.
+* **Estado:** ✅ Completado.
 
 ---
 
@@ -75,8 +75,7 @@ Nuestro tablero en GitHub Projects refleja el ciclo de vida de cada tarea:
 1.  **Backlog:** Repositorio de todas las ideas, deuda técnica y requisitos pendientes.
 2.  **Ready for Sprint:** Tareas seleccionadas y detalladas para la iteración actual.
 3.  **In Progress:** Tareas activamente en desarrollo (Rama `feature/` creada).
-4.  **In Review / QA:** Pull Request abierto. El código está siendo validado por los pipelines automáticos y revisión humana.
-5.  **Done:** Código fusionado en `develop` y funcionalidad verificada.
+4.  **Done:** Código fusionado en `develop` y funcionalidad verificada.
 
 ---
 
