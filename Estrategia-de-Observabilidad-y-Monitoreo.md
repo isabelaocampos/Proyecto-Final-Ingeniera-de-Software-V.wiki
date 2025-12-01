@@ -34,7 +34,7 @@ Se sustituyó el patrón de *Sidecar logging* por un **DaemonSet** de agente de 
 
 
 *Figura 2: Agregación de logs distribuidos en Container Insights.*
-<img width="1280" height="426" alt="image" src="https://github.com/user-attachments/assets/6e092834-bcf6-4273-be85-7f8cc30a03d7" />
+<img width="1280" height="500" alt="image" src="https://github.com/user-attachments/assets/6e092834-bcf6-4273-be85-7f8cc30a03d7" />
 
 
 ### 2.3. Trazabilidad Distribuida (Distributed Tracing)
