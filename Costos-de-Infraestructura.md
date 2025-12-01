@@ -20,6 +20,7 @@ Para el desarrollo de este proyecto, se implementó una estrategia de **"Cost-Aw
 | **TOTAL** | **Costo Real Acumulado** | **$14.61 USD** | Muy por debajo del presupuesto mensual ($100 USD). |
 
 > **Evidencia:** Ver Dashboard de Azure Cost Management en la *Figura 9.3*.
+![Image](https://github.com/user-attachments/assets/f8f4f4b8-4bfa-4f0f-9ef6-bfc912e5c57b)
 
 ## 3. Proyección de Costos: Entorno de Producción (Escenario Real)
 Si esta arquitectura se desplegara para un cliente real con tráfico productivo y alta disponibilidad (SLA 99.9%), los costos estimados serían:
